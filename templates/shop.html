@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+    <title>Shop - GOTHIC SNEAKERS</title>
+</head>
+<body>
+    <header>
+        <div class="logo">CROSS X BELL</div>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/shop" class="active">Store</a>
+            <a href="/cart">Cart</a>
+            <a href="/profile">Profile</a>
+        </nav>
+        <div class="auth">
+            <a id="home-sign-in-text" href="/auth/sign-in">Sign In</a>
+            <a id="home-sign-up-text" href="/auth/sign-up">Sign Up</a>
+        </div>
+    </header>
+
+    <main class="shop-page">
+        <!-- Баннер магазина -->
+        <section class="shop-banner">
+            <div class="banner-content">
+                <h1>GOTHIC COLLECTION</h1>
+                <p>Dark elegance in every stitch</p>
+            </div>
+        </section>
+
+        <!-- Фильтры товаров -->
+        <section class="shop-filters">
+            <div class="filter-container">
+                <div class="filter-group">
+                    <span class="filter-label">CATEGORY</span>
+                    <select class="gothic-select">
+                        <option value="all">ALL SNEAKERS</option>
+                        <option value="limited">LIMITED EDITION</option>
+                        <option value="classic">CLASSIC BLACK</option>
+                        <option value="luxury">LUXURY LINE</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">SIZE</span>
+                    <select class="gothic-select">
+                        <option value="all">ALL SIZES</option>
+                        <option value="39">39</option>
+                        <option value="40">40</option>
+                        <option value="41">41</option>
+                        <option value="42">42</option>
+                        <option value="43">43</option>
+                        <option value="44">44</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">SORT BY</span>
+                    <select class="gothic-select">
+                        <option value="newest">NEWEST</option>
+                        <option value="price-low">PRICE: LOW TO HIGH</option>
+                        <option value="price-high">PRICE: HIGH TO LOW</option>
+                        <option value="popular">MOST POPULAR</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Сетка товаров -->
+        <section class="products-grid" id="products-grid">
+            <!-- Товары будут загружены через JavaScript -->
+        </section>
+
+        <!-- Пагинация -->
+        <section class="pagination">
+            <button class="page-btn prev-btn">‹</button>
+            <span class="page-numbers">
+                <span class="page-current">1</span>
+                <span class="page-total">/ 3</span>
+            </span>
+            <button class="page-btn next-btn">›</button>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="../static/img/logo.jpg" alt="CROSS X BELL Logo">
+                <div class="logo-text">CROSS X BELL</div>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>SHOP</h3>
+                    <a href="/shop?category=limited">Limited Edition</a>
+                    <a href="/shop?category=classic">Classic Collection</a>
+                    <a href="/shop?category=luxury">Luxury Line</a>
+                    <a href="/shop?category=new">New Arrivals</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>SUPPORT</h3>
+                    <a href="/help">Help Center</a>
+                    <a href="/shipping">Shipping Info</a>
+                    <a href="/returns">Returns & Exchanges</a>
+                    <a href="/contact">Contact Us</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>COMPANY</h3>
+                    <a href="/about">About Us</a>
+                    <a href="/careers">Careers</a>
+                    <a href="/press">Press</a>
+                    <a href="/stores">Store Locator</a>
+                </div>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h3>STAY IN THE DARK</h3>
+                <p>Subscribe for exclusive drops and dark style inspiration</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="YOUR EMAIL" required>
+                    <button type="submit">SUBSCRIBE</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="copyright">© 2024 CROSS X BELL. ALL RIGHTS RESERVED.</div>
+            <div class="footer-social">
+                <a href="#" class="social-icon">IG</a>
+                <a href="#" class="social-icon">X</a>
+                <a href="#" class="social-icon">TG</a>
+                <a href="#" class="social-icon">YT</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../static/js/shop.js"></script>
+</body>
+</html>

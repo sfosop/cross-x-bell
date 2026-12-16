@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+    <title>Register - GOTHIC SNEAKERS</title>
+</head>
+<body>
+    <!-- Фоновые изображения -->
+    <div class="background-images">
+        <div class="bg-left"></div>
+        <div class="bg-right"></div>
+    </div>
+    
+    <header>
+        <div class="logo">CROSS X BELL</div>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/shop">Store</a>
+            <a href="/cart">Cart</a>
+            <a href="/profile">Profile</a>
+        </nav>
+        <div class="auth">
+            <a id="home-sign-in-text" href="/auth/sign-in">Sign In</a>
+            <a id="home-sign-up-text" href="/auth/sign-up">Sign Up</a>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <div class="auth-container">
+            <!-- Логотип над формой -->
+            <div class="auth-logo">
+                <img src="../static/img/logo.jpg" alt="CROSS X BELL Logo">
+            </div>
+            
+            <!-- Форма регистрации -->
+            <div class="auth-form">
+                <h2>CREATE ACCOUNT</h2>
+                <form id="signup-form" method="POST" action="/auth/sign-up">
+                    <div class="form-group">
+                        <input type="text" name="username" placeholder="USERNAME" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="EMAIL" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" name="password" placeholder="PASSWORD" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" name="confirm_password" placeholder="CONFIRM PASSWORD" required>
+                    </div>
+                    <button type="submit">SIGN UP</button>
+                </form>
+                
+                <!-- Ссылка на вход -->
+                <div class="auth-link">
+                    <p>Уже есть аккаунт? <a href="/auth/sign-in">войти</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../static/js/auth.js"></script>
+</body>
+</html>

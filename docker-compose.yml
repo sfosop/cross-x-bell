@@ -1,0 +1,42 @@
+version: '3.9'
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: dark_pg
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      - ":3006" # внешний порт 3006 как в локальном dsn
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dark_admin"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  app:
+    build: .
+    container_name: dark_app
+    restart: unless-stopped
+    environment:
+      # Можно передать цельный DSN через DB_DSN, либо компоненты ниже
+      # DB_DSN: ${DB_DSN}
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: ${POSTGRES_USER}
+      DB_PASS: ${POSTGRES_PASSWORD}
+      DB_NAME: ${POSTGRES_DB}
+    ports:
+      - "1478:1478"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./:/app_src:ro
+
+volumes:
+  pg_data:

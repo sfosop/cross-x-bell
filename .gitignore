@@ -1,0 +1,11 @@
+# локальные переменные окружения (не коммитить)
+.env
+
+# IDE/OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Docker volumes / tmp
+pg_data/
+node_modules/
